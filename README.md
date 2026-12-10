@@ -32,7 +32,7 @@ En cada paso de tiempo (Δt = 0,005 s) el bucle principal de [`main.py`](src/mai
 5. **Integración:** aplica la gravedad y avanza posición y velocidad con el método de Euler (`IntegracionEstatica.py`).
 6. **Exportación:** cada 30 pasos guarda un fotograma `.bin` para RealFlow (`ExportadorBin.py`).
 
-## Extras implementados (6 de 8)
+## Extras implementados
 
 1. **Modelo versátil:** se pueden cambiar los parámetros iniciales (masa, viscosidad, *h*, velocidad…) y el sistema se sigue estabilizando.
 2. **Columna circular:** las partículas de cada capa se colocan en circunferencias concéntricas, calculando el ángulo entre partículas según el radio de cada anillo.
